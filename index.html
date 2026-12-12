@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liquorice Dragon</title>
+<meta name="description" content="Steve Barrey, 'The Liquorice Dragon'. Brighton born entrepreneur with a diverse portfolio across food and hospitality, entertainment and art, music, technology and writing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* White and airy; ink text, deep teal accent. One idea throughout: dots that get joined. */
+:root{--ink:#14181B;--soft:#4A5257;--paper:#fff;--tint:#F4F2ED;--teal:#0E5F63;--line:rgba(20,24,27,.13);--display:"Cormorant Garamond",Georgia,serif;--body:"Manrope",system-ui,sans-serif;--pad:clamp(1.25rem,6vw,7rem)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.75 var(--body);cursor:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20d%3D%22M2%202%20L30%209%20Q23.5%2011%2023.5%2017.5%20Q18%2015.5%2017%2022.5%20Q12%2019.5%209%2030%20Z%22%20fill%3D%22%2314181B%22%20stroke%3D%22%23fff%22%20stroke-width%3D%221.1%22%20stroke-linejoin%3D%22round%22%20paint-order%3D%22stroke%22/%3E%3Cpath%20d%3D%22M2%202%20L23.5%2017.5%20M2%202%20L17%2022.5%22%20stroke%3D%22%23fff%22%20stroke-width%3D%22.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E") 2 2,auto;-webkit-font-smoothing:antialiased}
+a,button,label{cursor:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20d%3D%22M2%202%20L30%209%20Q23.5%2011%2023.5%2017.5%20Q18%2015.5%2017%2022.5%20Q12%2019.5%209%2030%20Z%22%20fill%3D%22%2314181B%22%20stroke%3D%22%23fff%22%20stroke-width%3D%221.1%22%20stroke-linejoin%3D%22round%22%20paint-order%3D%22stroke%22/%3E%3Cpath%20d%3D%22M2%202%20L23.5%2017.5%20M2%202%20L17%2022.5%22%20stroke%3D%22%23fff%22%20stroke-width%3D%22.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E") 2 2,pointer}
+img{display:block;max-width:100%}h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08;margin:0}p{margin:0 0 1em}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:.9em;flex:none;background:var(--teal);vertical-align:middle}
+.btn{display:inline-block;font:600 .78rem var(--body);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:#fff;background:var(--ink);border:1px solid var(--ink);border-radius:99px;padding:1.2em 2.4em;transition:background .2s,border-color .2s}
+.btn:hover{background:var(--teal);border-color:var(--teal)}
+.join{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.join polyline{fill:none;stroke:var(--teal);stroke-width:1.25;stroke-linejoin:round;stroke-dasharray:var(--len,0);stroke-dashoffset:var(--len,0)}
+#trail{position:fixed;inset:0;pointer-events:none;z-index:99}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="home">
+
+<style>
+.nav{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem 1.5rem;padding:1.1rem var(--pad);background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:.8rem;font:600 clamp(.85rem,1.6vw,1.02rem) var(--body);text-transform:uppercase;letter-spacing:.3em;text-decoration:none}
+.mark{width:1.6rem;height:1.6rem}
+.nav ul{display:flex;gap:clamp(1rem,3vw,2.6rem);list-style:none;margin:0;padding:0;font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.nav ul a{text-decoration:none;padding:.4em 0;border-bottom:1px solid transparent;transition:border-color .2s,color .2s}.nav ul a:hover{border-color:var(--teal);color:var(--teal)}
+</style>
+<header class="nav">
+  <a class="brand" href="#home"><svg xmlns="http://www.w3.org/2000/svg" class="mark" aria-hidden="true" viewBox="0 0 32 32"><path d="M2 2 L30 9 Q23.5 11 23.5 17.5 Q18 15.5 17 22.5 Q12 19.5 9 30 Z" fill="#14181B" stroke="#fff" stroke-width="1.1" stroke-linejoin="round" paint-order="stroke"/><path d="M2 2 L23.5 17.5 M2 2 L17 22.5" stroke="#fff" stroke-width=".8" fill="none" stroke-linecap="round"/></svg>Liquorice Dragon</a>
+  <nav aria-label="Main"><ul><li><a href="#home">Home</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#contact-me">Contact Me</a></li></ul></nav>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,5vw,5rem);align-items:center;padding:clamp(3rem,7vw,6.5rem) var(--pad) clamp(4rem,8vw,7.5rem)}
+.hero h1{font-size:clamp(2.7rem,6.2vw,6rem);letter-spacing:-.015em;text-wrap:balance}
+.hero p{font-size:clamp(1.02rem,1.35vw,1.2rem);max-width:35em;margin:1.8em 0 2.4em;color:var(--soft)}
+.net{position:relative;margin:0;padding:4.2rem 1.6rem}
+.portrait{position:relative;z-index:1;width:100%;aspect-ratio:1/1.08;object-fit:cover;object-position:68% 50%;border-radius:4px}
+.node{position:absolute;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:.7em;font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;white-space:nowrap;line-height:1;transition:color .2s}
+.node i{width:11px;height:11px;border-radius:50%;background:var(--paper);border:2px solid var(--teal);flex:none;transition:background .2s}
+.node:hover{color:var(--teal)}.node:hover i{background:var(--teal)}.node.r{align-items:flex-end}.node.t{flex-direction:column-reverse}
+.net .join polyline{transition:stroke-dashoffset 3s cubic-bezier(.6,0,.2,1) .3s}.net.joined .join polyline{stroke-dashoffset:0}
+@media (max-width:860px){.hero{grid-template-columns:1fr}.net{padding:3rem .4rem}.node{font-size:.62rem;letter-spacing:.08em}}
+</style>
+<section class="hero">
+  <div>
+    <h1>Steve Barrey - 'The Liquorice Dragon'</h1>
+    <p>Brighton born and raised Steve Barrey aka ‘The Liquorice Dragon’ has the entrepreneurial gene embedded within his DNA. His approach to business along with nearly 40 years’ experience in top financial centres, allows him to bring globally recognised disciplines, to start-up businesses and social enterprises.</p>
+    <a class="btn" href="#portfolio">View projects</a>
+  </div>
+  <figure class="net" data-loop>
+    <svg class="join" aria-hidden="true"><polyline/></svg>
+    <img class="portrait" src="hero.webp" alt="Liquorice Dragon" width="925" height="446">
+    <a class="node t" style="left:3%;top:1.3rem" href="#cat-food"><i></i>Food &amp; Hospitality</a>
+    <a class="node r t" style="right:1%;top:.4rem" href="#cat-ent"><i></i>Entertainment &amp; Art</a>
+    <a class="node r" style="right:5%;bottom:1.5rem" href="#cat-music"><i></i>Music</a>
+    <a class="node" style="left:40%;bottom:.5rem" href="#cat-tech"><i></i>Technology</a>
+    <a class="node" style="left:0;bottom:1.6rem" href="#cat-writing"><i></i>Writing</a>
+  </figure>
+</section>
+
+<style>
+.band{position:relative;overflow:hidden;background:var(--tint);padding:clamp(4.5rem,11vw,9.5rem) var(--pad);text-align:center}
+.motto{position:relative;z-index:1;font-size:clamp(1.6rem,6vw,5.2rem);letter-spacing:.12em;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.3em .5em}
+.motto>span{position:relative;z-index:1;background:var(--tint);padding:0 .12em}.band .join{z-index:0}
+.pip{position:relative;z-index:2;display:inline-block;width:.2em;height:.2em;border-radius:50%;background:var(--teal)}
+.band .stray{position:absolute;width:9px;height:9px;border-radius:50%;background:var(--tint);border:2px solid var(--teal)}
+.band .join polyline{transition:stroke-dashoffset 2.6s cubic-bezier(.6,0,.2,1)}.band.joined .join polyline{stroke-dashoffset:0}
+</style>
+<section class="band" data-join>
+  <svg class="join" aria-hidden="true"><polyline/></svg>
+  <i class="stray" style="left:5%;top:24%"></i><i class="stray" style="left:19%;top:78%"></i><i class="stray" style="left:83%;top:18%"></i><i class="stray" style="left:95%;top:72%"></i>
+  <h2 class="motto"><span>JOIN</span><b class="pip"><span class="vh"> . </span></b><span>THE</span><b class="pip"><span class="vh"> . </span></b><span>DOTS</span></h2>
+</section>
+
+<style>
+.wrap{padding:clamp(4rem,9vw,8rem) var(--pad)}
+.title{font-size:clamp(2.4rem,5vw,4.2rem);margin-bottom:clamp(2.2rem,5vw,4.5rem)}
+.title::after{content:"";display:block;width:64px;height:9px;margin-top:.45em;background:radial-gradient(circle at 4.5px 50%,var(--teal) 0 4px,transparent 4.5px),radial-gradient(circle at calc(100% - 4.5px) 50%,var(--teal) 0 4px,transparent 4.5px),linear-gradient(var(--teal),var(--teal)) center/100% 1.25px no-repeat}
+.dv{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(2rem,6vw,6.5rem);border-top:1px solid var(--line)}
+.stage{position:sticky;top:5.5rem;height:calc(100vh - 7rem);display:flex;align-items:center;gap:clamp(1.2rem,2.5vw,2.5rem);padding:1.5rem 0}
+.rail{position:relative;list-style:none;margin:0;padding:0;display:flex;flex-direction:column;justify-content:space-between;height:min(62%,420px);flex:none}
+.rail::before,.rail::after{content:"";position:absolute;left:6.5px;top:7px;width:1.25px;height:calc(100% - 14px);background:var(--line)}
+.rail::after{background:var(--teal);transform-origin:top;transform:scaleY(var(--p,0))}
+.rail a{position:relative;z-index:1;display:flex;align-items:center;gap:.9em;font-size:.68rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--soft);line-height:1;transition:color .3s}
+.rail i{width:14px;height:14px;border-radius:50%;background:var(--paper);border:2px solid var(--teal);flex:none;transition:background .3s,box-shadow .3s}
+.rail .on a{color:var(--ink)}.rail .past i,.rail .on i{background:var(--teal)}.rail .on i{box-shadow:0 0 0 6px rgba(14,95,99,.12)}
+.frames{position:relative;flex:1;min-width:0;height:min(100%,640px);border-radius:4px;overflow:hidden;background:var(--tint)}
+.frames img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.05);transition:opacity .7s,transform 1.2s cubic-bezier(.2,.6,.2,1)}
+.frames img.fit{object-fit:contain;padding:8%}.frames img.blk{background:#000;padding:0}.frames img.wht{background:#fff}
+.frames img.on{opacity:1;transform:none}
+.cat{min-height:78vh;display:flex;flex-direction:column;justify-content:center;padding:3rem 0;scroll-margin-top:5rem;opacity:.28;transition:opacity .5s}
+.cat.on{opacity:1}
+.cat>img{display:none}
+.cat h3{font-size:clamp(2rem,3.7vw,3.4rem);letter-spacing:.02em;margin-bottom:.7em}.cat h3 .dot{display:none}
+.cat p{max-width:60ch;color:var(--soft)}.cat a{color:var(--teal);font-weight:600}
+@media (max-width:900px){.dv{display:block}.stage{display:none}.cat{min-height:0;opacity:1;padding:2.5rem 0;border-top:1px solid var(--line)}.cat:first-of-type{border-top:0}.cat>img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:4px;margin-bottom:1.5rem}}
+.more{padding-top:clamp(2rem,4vw,3rem);border-top:1px solid var(--line)}
+</style>
+<section class="wrap" id="a-diverse-portfolio">
+  <h2 class="title">A Diverse Portfolio</h2>
+  <div class="dv" id="dv">
+    <div class="stage" aria-hidden="true"><ol class="rail"><li><a href="#cat-food" tabindex="-1"><i></i>FOOD &amp; HOSPITALITY</a></li><li><a href="#cat-ent" tabindex="-1"><i></i>ENTERTAINMENT &amp; ART</a></li><li><a href="#cat-music" tabindex="-1"><i></i>MUSIC</a></li><li><a href="#cat-tech" tabindex="-1"><i></i>TECHNOLOGY</a></li><li><a href="#cat-writing" tabindex="-1"><i></i>WRITING</a></li></ol><div class="frames"><img class="" src="cat-food.webp" alt=""><img class="fit blk" src="cat-ent.webp" alt=""><img class="" src="cat-music.webp" alt=""><img class="fit wht" src="cat-tech.webp" alt=""><img class="fit" src="cat-writing.webp" alt=""></div></div>
+    <div class="cats">
+  <article class="cat" id="cat-food"><img src="cat-food.webp" alt="A plated fine-dining dish on a dark marble table" loading="lazy"><div><h3>FOOD &amp; HOSPITALITY</h3><p>White Onyx providing exclusive hospitality services by often collaborating and forming partnerships. This business also designs and oversees the dining experience for The Tunnel Club Brighton &amp; Hove Albion’s newest and most innovative matchday experience. White Onyx also is the development brand that brought BITES to The Terrace at The Amex Stadium.</p></div></article>
+<article class="cat" id="cat-ent"><img src="cat-ent.webp" alt="Poster for the play Punchline, a Liquorice Dragon production" loading="lazy"><div><h3>ENTERTAINMENT &amp; ART</h3><p>As an Executive Producer, Steve became involved with the short film I AM SUPER, because he believed in the vision of Rupert Charmak’s (writer and director) project and can see the universe he is trying to create, with Brighton as an eclectic backdrop and a place he loves to see on the big screen. Steve contributed with seed funding for the short film and helped create the sample graphic novel for I AM SUPER. Looking to create a full graphic novel, based on the feature film, Rupert and Steve teamed up to create a concept.</p></div></article>
+<article class="cat" id="cat-music"><img src="cat-music.webp" alt="Beams of light over a concert crowd" loading="lazy"><div><h3>MUSIC</h3><p>Steve has his own artist management company and record label, <a href="http://liquoricedragon.com/liquorice-dragon-records.html" target="_blank" rel="noopener">Liquorice Dragon Records</a>. This has seen him hit the top 10 UK music charts and establish himself in this creative industry with numerous releases cutting across multiple genres by working alongside legendary music producers and DJ`s such as <a href="https://www.russellsmallmusic.com/" target="_blank" rel="noopener">Russell Small</a> and <a href="https://www.thesun.co.uk/tvandshowbiz/music/22316772/steve-mac-has-blessed-us-with-a-selection-of-amazing-acid-house/" target="_blank" rel="noopener">Steve Mac</a> with his <a href="https://www.youtube.com/channel/UC7DsM2kX0h6ZuocVSkfAKJA" target="_blank" rel="noopener">You Tube channel</a> showing some great music videos featuring <a href="https://open.spotify.com/artist/4WwVhtYn3GFI78Chmxcvjg" target="_blank" rel="noopener">LazerGirl</a>.</p><p>Steve`s label is run by <a href="https://chrishampshire.co.uk/" target="_blank" rel="noopener">Chris Hampshire</a> who has also collaborated with Steve resulting in him being be part of <a href="https://therecordrepublic.com/" target="_blank" rel="noopener">The Record Republic</a> vinyl record company. Steve is passionate about music, art and culture and prides himself in supporting and nurturing up-and-coming businesses and talented individuals so that they reach their full potential finding ways to bring unique products to market.</p></div></article>
+<article class="cat" id="cat-tech"><img src="cat-tech.webp" alt="Sniffz logo, the official dog meeting point" loading="lazy"><div><h3>TECHNOLOGY</h3><p>With Steve’s experience In scoping and building technology platforms will naturally see his interests drawn to all things tech. Steve spent many years in the most prestigious centres in the UK and Channel Islands using technologies such as AI, robotic process automation, cognitive solutions and intelligent workflows to resolve major challenges for businesses and dramatically improve service. WIth many of Steve’s tech builds costing millions of pounds, he understands how any return of investment and benefits realisation is critical before embarking on any technology solutions. Steve’s experience in running large operations allows him to provide a useful ‘consumer lens’ when advising or building technologies which allows the end product to exceed the exceptions of the users and the markets they operate in. His approach of beginning with the end in mind, allows him to ensure his vision is understood before any work is begun. Steve had the privileged to apply technology across many industries and has worked with the very best solution architects delivering with both AWS and Azure solutions.</p><p>This technology experience is leveraged with his portfolio and continues to ensure Steve asks the question ‘how can we use technology to improve the business and consumer experience’ in everything he is involved with.</p></div></article>
+<article class="cat" id="cat-writing"><img src="cat-writing.webp" alt="Cover of Blood &amp; Ink: Liquorice Dragon &amp; The Silent Horiyoshi by Steve Barrey" loading="lazy"><div><h3>WRITING</h3><p>With a love of drawing on his own experiences and 'joining the dots', Steve's writing naturally ebbs and flows revealing surprises, links and hidden gems that allow his novels to bleed into each other. These experiences, coupled with detailed research and Steve's genuine understanding and interest in human and societal behaviour, ensures his writing feels familiar to his readers whilst taking them to worlds and situations very few would encounter. Steve's writing draws upon the people he has met, the places he knows, the art and culture of tattooing, and his enduring fascination with human nature.</p></div></article>
+
+    </div>
+  </div>
+  <div class="more"><a class="btn" href="#portfolio">View Portfolio</a></div>
+</section>
+
+<section class="band" data-join>
+  <svg class="join" aria-hidden="true"><polyline/></svg>
+  <i class="stray" style="left:4%;top:70%"></i><i class="stray" style="left:27%;top:16%"></i><i class="stray" style="left:71%;top:84%"></i><i class="stray" style="left:94%;top:22%"></i>
+  <h2 class="motto"><span>PEOPLE</span><b class="pip"><span class="vh">. </span></b><span>BEFORE</span><b class="pip"><span class="vh">. </span></b><span>PROFITS</span><b class="pip"><span class="vh"> .</span></b></h2>
+</section>
+
+<style>
+.folio .lede{max-width:40em;color:var(--soft);margin:-1.5rem 0 3rem}
+.grid{position:relative}
+.proj{position:relative;z-index:1;display:grid;grid-template-columns:1fr 110px 1fr;align-items:center;padding:clamp(2rem,4vw,3.6rem) 0}
+.shot{aspect-ratio:4/3;background:var(--tint);border-radius:4px;overflow:hidden;display:grid;place-items:center;padding:1.5rem}
+.shot img{max-width:100%;max-height:100%;width:auto;height:auto;min-height:0;object-fit:contain}
+.shot.cover{padding:0}.shot.cover img{width:100%;height:100%;object-fit:cover}
+.shot.dark{background:#0B0B0B}
+.knot{justify-self:center;width:15px;height:15px;border-radius:50%;background:var(--paper);border:2px solid var(--teal);transform:translateX(-26px);transition:background .3s,box-shadow .3s}
+.proj:nth-child(even) .knot{transform:translateX(26px)}
+.knot.lit{background:var(--teal);box-shadow:0 0 0 6px rgba(14,95,99,.12)}
+.proj:nth-child(even) .shot{order:3}.proj:nth-child(even) .knot{order:2}.proj:nth-child(even) .txt{order:1}
+.txt{background:var(--paper)}
+.proj h3{font-size:clamp(1.8rem,3vw,2.6rem);margin-bottom:.55em}.proj h3 .dot,.proj .sep{display:none}
+.proj .name{overflow-wrap:anywhere}
+.proj .role{display:block;font:600 .72rem var(--body);letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-top:.9em}
+.proj p{color:var(--soft);max-width:60ch}.proj a{color:var(--teal);font-weight:600}
+@media (max-width:820px){.proj{grid-template-columns:34px 1fr;align-items:start;row-gap:1.2rem}.proj .knot,.proj:nth-child(even) .knot{order:0;grid-row:1/3;transform:none;justify-self:start;margin-top:.4rem}.proj .shot,.proj:nth-child(even) .shot{order:0;grid-column:2}.proj .txt,.proj:nth-child(even) .txt{order:0;grid-column:2}}
+</style>
+<section class="wrap folio" id="portfolio">
+  <h2 class="title">Portfolio</h2>
+  <div class="grid" id="thread"><svg class="join" aria-hidden="true"><polyline/></svg>
+  <article class="proj"><div class="shot "><img src="p-audiographica.webp" alt="Colorful geometric logo with &#x27;AUDIOGRAPHICA MEDIA&#x27; text."></div><i class="knot"></i><div class="txt"><h3><i class="dot pink"></i><span class="name">Audiographica Media</span><span class="sep"> – </span><span class="role">Founder &amp; Director</span></h3><p>Being lover of art, music and storytelling, Steve co-founded Audiogrpahica Media to bring to market new concepts such as immersive vinyl®️ and graphic novels that play out the story of the track. Audiographica Media looks at the bleeding concepts together to create new bold and immersive experiences. Audiographica media is a concept and asset rich business created from inspired thinking and brave action.</p></div></article>
+<article class="proj"><div class="shot cover"><img src="p-besaucy.webp" alt="Three people proudly display jars of spreads."></div><i class="knot"></i><div class="txt"><h3><i class="dot yellow"></i><span class="name">BeSaucy &amp; Be Fries</span><span class="sep"> – </span><span class="role">Investor &amp; Mentor</span></h3><p>Steve fell in love with this business in 2026 and applied his Liquorice Dragon mindset to support, invest and help develop the business. With the business run by a wonderful family and the product being simple but memorable, Steve was always going to get involved and look to help which he did including the transitioning of the business to focus on the award winning BeSaucy mayos whilst looking for new opportunities for BeFries. Steve has been instrumental in helping to shape and bring the success the business is now enjoying.</p></div></article>
+<article class="proj"><div class="shot cover"><img src="p-bites.webp" alt="Two hot dogs with sauces and toppings on branded paper."></div><i class="knot"></i><div class="txt"><h3><i class="dot blue"></i><span class="name">Bites – The Terrace</span><span class="sep"> – </span><span class="role">BHA FC*</span></h3><p>As the co-founder, Steve was delighted to bring Bites to the BHA FC fan-zone, The Terrace. Working with one of his long term business partners, Steven Edwards, BBC Masterchef -The Professionals winner, a premium burger and bratdog menu was developed and enjoyed by fans and visitors alike. The clever use of premium ingredients, flavour combinations and an obsession with fine dining, has brought something special to market through Bites®️</p></div></article>
+<article class="proj"><div class="shot "><img src="cat-writing.webp" alt="Graphic featuring a dragon and bold red and yellow text."></div><i class="knot"></i><div class="txt"><h3><i class="dot orange"></i><span class="name">Blood &amp; Ink</span><span class="sep"> – </span><span class="role">Writer &amp; Publisher</span></h3><p>With a love of drawing on his own experiences and 'joining the dots', Steve's writing naturally ebbs and flows revealing surprises, links and hidden gems that allow his novels to bleed into each other. These experiences, coupled with detailed research and Steve's genuine understanding and interest in human and societal behaviour, ensures his writing feels familiar to his readers whilst taking them to worlds and situations very few would encounter. Steve's writing draws upon the people he has met, the places he knows, the art and culture of tattooing, and his enduring fascination with human nature.</p><p>The Blood and Ink series is a collection of four novels with the first two in the series published in late 2027. Although each novel is a satisfying story in its own right, Steve manages to link them all with inspired storytelling and an ability to reveal hidden gems along the way.</p></div></article>
+<article class="proj"><div class="shot "><img src="p-byteclub.webp" alt="Football chefs challenge AI to cook better in Brighton vs West Ham edition."></div><i class="knot"></i><div class="txt"><h3><i class="dot pink"></i><span class="name">Byte Club</span><span class="sep"> – </span><span class="role">Writer &amp; Producer</span></h3><p>Steve is never one to leave an itch un-scratched! His desire to bring a completely unique cooking show that involved football, the best chefs around and Artificial Intelligence was fulfilled with Byte Club®️. Having written the concept, Steve engaged with 7fifty to shoot the pilot episode. This pilot, filmed within the exclusive Tunnel Club at BHA FC’s Amex Stadium, was an instant success with ex-players from West Ham United and Brighton &amp; Hove Albion blind tasting to judge if man or machine came out on top.</p></div></article>
+<article class="proj"><div class="shot dark"><img src="p-closr.webp" alt="App store page for Closr, a Sussex savings app."></div><i class="knot"></i><div class="txt"><h3><i class="dot yellow"></i><span class="name">Closr App</span></h3><p>Steve’s passion for local businesses and consumer engagement led him to asked questions of this new app from the tech entrepreneur and founder, Nathan Hobden. It was no surprise that after explaining the benefits to a local business, the customer and the local community, of Closr, he would get involved. This involvement took the shape of bring =in new opportunities to the business and helping to encourage a bolder marketing approach. Although a small investor, Steve is committed fully to its future and evolution.</p></div></article>
+<article class="proj"><div class="shot cover"><img src="cat-music.webp" alt="Concert stage with beams of light and audience."></div><i class="knot"></i><div class="txt"><h3><i class="dot blue"></i><span class="name">Crescendo Solutions</span><span class="sep"> – </span><span class="role">Founder</span></h3><p>With music and business running through Steve’s veins, the need for a business that brought the two together was always going to happen. This software and system solutions business was co-founded with Steve’s record label director and friend Chris Hampshire. This business has been working on bringing a new solution to the music industry and the plans are to release in 2027. Steve’s experience in the city and working with global financial instructions combined with the co-founder’s experience in music, royalties and associated softwares, ensures a success for this ground breaking delivery.</p></div></article>
+<article class="proj"><div class="shot cover"><img src="p-etch.webp" alt="Modern dining area with green seating and illuminated wall lights."></div><i class="knot"></i><div class="txt"><h3><i class="dot orange"></i><span class="name">etch</span></h3><p>The flagship restaurant in Steven Edwards portfolio, was co-founded with Steve over ten years ago following a partnership four years previously. With an approach from his now long term business parter Steven Edwards saw Steve take one of his trademark leaps of faith, holding an investment cheque in one hand and shaking Steven’s hand with the other. After two refurbishments and taking over the premises next door, the etch restaurant has grown from strength to strength picking up international wards for dining, wine lists and service. Steve ability to bring local investors and influential businessmen to the business has allowed the restaurant to expand and develop into what is it today and what it will be in the future.</p></div></article>
+<article class="proj"><div class="shot dark"><img src="p-flutterbye.webp" alt="Woman with butterflies and play text."></div><i class="knot"></i><div class="txt"><h3><i class="dot pink"></i><span class="name">Flutter-Bye</span><span class="sep"> - </span><span class="role">Writer &amp; Producer</span></h3><p>Following the successful production of Punchline by Andrew Kay, Steve was inspired to write his own script to bring more drama to the Brighton scene with FLUTTER-BYE. This new play, saw BBC’s Allison Ferns take on her first ever one-woman play, which followed the character of Mary, who guided the audience through a fast-paced,  emotional journey as she looked back at the promising singing career she sacrificed to care for her mother who lived with dementia.</p><p>A <a href="http://liquoricedragon.com/pdf/flutter-bye-booklet.pdf" target="_blank" rel="noopener">souvenir brochure</a> was produced for the premier performance in Brighton which includes cast quotes, unseen photographs and those all important reviews.</p></div></article>
+<article class="proj"><div class="shot cover"><img src="p-iamsuper.webp" alt="A man with &#x27;SUPER&#x27; and motivational text overlay."></div><i class="knot"></i><div class="txt"><h3><i class="dot yellow"></i><span class="name">I AM SUPER</span><span class="sep"> – </span><span class="role">Executive Producer</span></h3><p>As an Executive Producer, Steve became involved with the short film <a href="https://www.suckerpunchproductions.uk/current-projects-2" target="_blank" rel="noopener">I AM SUPER</a>, because he believed in the vision of Rupert Charmak’s (writer and director) project and can see the universe he is trying to create, with Brighton as an eclectic backdrop and a place he loves to see on the big screen. Steve contributed with seed funding for the short film and helped create the sample graphic novel for <a href="https://www.suckerpunchproductions.uk/current-projects-2" target="_blank" rel="noopener">I AM SUPER</a>. Looking to create a full graphic novel, based on the feature film, Rupert and Steve teamed up to create a concept.</p></div></article>
+<article class="proj"><div class="shot "><img src="p-kimm.webp" alt="Kim M Artist signing artwork at a table"></div><i class="knot"></i><div class="txt"><h3><i class="dot blue"></i><span class="name">Kim M Artist</span><span class="sep"> – </span><span class="role">Manager</span></h3><p>This business is very close to home with his wife, Kim being the artist he manages. Steve undertakes the role of manager and marketing director by looking and finding new ways to bring Kim’s inspiring work to market. This has led to many celebrity collectors as well as London exhibitions and award winning publications. As a creative himself, it allows Steve to not interfere with the artists work itself but allows him to see opportunities that bring the recognition Kim M Artist®️ deserves.</p></div></article>
+<article class="proj"><div class="shot "><img src="p-lazergirl.webp" alt="LazerGirl logo"></div><i class="knot"></i><div class="txt"><h3><i class="dot orange"></i><span class="name">LazerGirl</span><span class="sep"> – </span><span class="role">Manager</span></h3><p>Whilst recovering from serious illness in Puerto Banus, Spain, a friend played a track on his phone, which was recorded at home. Steve loved the melody and the lyrics and within 20 minutes, was calling the UK from his mobile and speaking to the singer-songwriter waiting for a bus in the rain. Steve remembers his exact words, ‘we need to meet’. The following few months saw Steve as her new manager, launch the new LazerGirl. which resulted in live gigs, a vinyl record, numerous tracks and videos and a number six in the dance charts, most found on the Liquorice Dragon Records music channel.</p></div></article>
+<article class="proj"><div class="shot dark"><img src="p-ldrecords.webp" alt="Liquorice Dragon Records dragon logo"></div><i class="knot"></i><div class="txt"><h3><i class="dot pink"></i><span class="name">Liquorice Dragon Records</span></h3><p>Following the success of his new artist Lazergirl, Steve undertook the production and release of a new track to raise funds for the NHS during the Covid Pandemic. The track was co-written by Tony Moore (Iron Maiden, Cutting Crew) and recorded at the world famous RAK studios. The success of the track and video created the springboard for Steve to begin his own record label allowing him to continue to release music. This independent label allows Steve to support new and upcoming singer-songwriters.</p></div></article>
+<article class="proj"><div class="shot dark"><img src="cat-ent.webp" alt="Poster for the play Punchline starring Brian Capron"></div><i class="knot"></i><div class="txt"><h3><i class="dot yellow"></i><span class="name">Punchline</span><span class="sep"> – </span><span class="role">Producer</span></h3><p>Steve immediately became interested in the production when he heard about the concept and how the play was being written for his talented friend and renowned actor, Brian Capron. Steve believes in the vision that Andrew Kay (writer) had in bringing his writing to stage writing and through his passion for Brighton and the creative industry, Steve immediately became involved and brought on board Rupert Charmak to director the play. Steve’s belief in others came through again in this five star reviewed production.</p></div></article>
+<article class="proj"><div class="shot cover"><img src="p-vermouth.webp" alt="A bottle of London Vermouth Company vermouth beside a cocktail"></div><i class="knot"></i><div class="txt"><h3><i class="dot blue"></i><span class="name">SE Dry Vermouth</span></h3><p>Produced by The London Vermouth Company, this venture is typical of Steve’s thinking and creative business competence. After speaking with a friend about his idea to create a high quality vermouth, he joined dots and brought a chef, a business partner and an idea together. This resulted in SE Dry vermouth which was awarded the No1 spot in a global awards ceremony. A beautiful vermouth brought to life through joining dots and people.</p></div></article>
+<article class="proj"><div class="shot dark"><img src="p-sense.webp" alt="sense. logo"></div><i class="knot"></i><div class="txt"><h3><i class="dot orange"></i><span class="name">sense.</span></h3><p>Steve is the co-founder of this exciting cocktail company bringing art, drink and a unique immersive experience to market. With his business parter and co-founder, Nathan Hobden, this new concept was launched in 2026 in Hove, East Sussex. Through inspired design, an obsession with quality, the best art and products, sense.®️ brings all things fun and menorble tougher in the world of cocktails. Curators who visit enjoy an experience from beginning with clever technology all the way through to sipping liquid art  in beautiful glassware. Steve brings his connections, drive and experience in hgh end hospitality to sense. making it a brand that has been described as ‘World Class’</p></div></article>
+<article class="proj"><div class="shot "><img src="p-sniffz.webp" alt="Sniffz app profile screen for a dog called Bambi"></div><i class="knot"></i><div class="txt"><h3><i class="dot pink"></i><span class="name">SNIFFZ App</span><span class="sep">– </span><span class="role">Adviser &amp; Backer</span></h3><p>Steve has found himself backing the second of his three family members by working with tech entrepreneur, Nathan Hobden, to bring his youngest daughter’s idea to life through this free community based dog-friendly app. Launched in September 2027, Sniffz®️ brings people, dogs and products together in a safe and engaging way that promotes, well-being, friendship and being a responsible dog owner together. Click HERE to download for free.</p></div></article>
+<article class="proj"><div class="shot "><img src="p-wchru.webp" alt="WCHRU logo"></div><i class="knot"></i><div class="txt"><h3><i class="dot yellow"></i><span class="name">WCHRU - Which Are You?</span></h3><p>This new retail tribal brand was born with Steve’s joined up conversations, bringing the right people together and always asking the question everyone thinks has ben answered, With regard to WCHR®️.this was to ask the question and secure the trademarks for Brighton Massive and Hove Actually for multiple classes. Steve’s foresight was paramount knowing that the thirty year celebration of the unification of Brighton and Hove was in April 2027. With artworks created, merchandise designed, cultural exhibitions booked and commercial arrangements already struck, 2027 looks to be an exciting year for WCHRU and all things Brighton and Hove.</p></div></article>
+<article class="proj"><div class="shot "><img src="p-whiteonyx.webp" alt="White Onyx logo"></div><i class="knot"></i><div class="txt"><h3><i class="dot blue"></i><span class="name">White Onyx Ltd</span><span class="sep"> – </span><span class="role">Co-Founder &amp; Director</span></h3><p>Much like Steve is with many of his business ventures, White Onyx is the company behind many others. Co-founded over ten years ago with long term business partner Steven Edwards, BBC MasterChef- The Professionals winner, this business bring menu design and delivering of fine and high quality dining to award winning venues such as Brighton and Hove Albion’s Tunnel Club and its Boardroom. Save enjoys leading a brand that is broad and flexible and ‘behind the curtian’ as it allows him to deliver services that will never be in conflict with his clients.</p></div></article>
+
+  </div>
+</section>
+
+<style>
+.out{background:var(--tint)}
+.wall{columns:4 220px;column-gap:1rem;list-style:none;margin:0;padding:0}
+.wall li{break-inside:avoid;margin:0 0 1rem}
+.wall li.more-photo{display:none}.wall.open li.more-photo{display:block}
+.wall button{display:block;width:100%;padding:0;border:0;background:none;border-radius:4px;overflow:hidden}
+.wall img{width:100%;transition:transform .6s cubic-bezier(.2,.6,.2,1),filter .3s}
+.wall button:hover img,.wall button:focus-visible img{transform:scale(1.04);filter:brightness(1.06)}
+.out .more{border:0;text-align:center;padding-top:clamp(1.5rem,3vw,2.5rem)}
+#lb{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100vw;height:100vh;overflow:hidden}
+#lb::backdrop{background:rgba(255,255,255,.96)}
+#lb[open]{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:1rem;padding:clamp(1rem,3vw,2.5rem)}
+#lb img{max-width:100%;max-height:calc(100vh - 7rem);margin:auto;border-radius:4px;box-shadow:0 20px 60px rgba(20,24,27,.18)}
+#lb button{width:3.2rem;height:3.2rem;border-radius:50%;border:1px solid var(--ink);background:#fff;color:var(--ink);font:400 1.4rem/1 var(--body);transition:background .2s,color .2s,border-color .2s}
+#lb button:hover{background:var(--teal);border-color:var(--teal);color:#fff}
+#lb .x{position:absolute;top:1.2rem;right:1.2rem;font-size:1.1rem}#lb .count{position:absolute;bottom:1.2rem;left:0;right:0;text-align:center;font-size:.75rem;font-weight:600;letter-spacing:.16em;color:var(--soft)}
+@media (max-width:600px){#lb[open]{grid-template-columns:1fr;padding:.75rem}#lb .pv,#lb .nx{position:absolute;bottom:3.2rem}#lb .pv{left:1rem}#lb .nx{right:1rem}}
+</style>
+<section class="wrap out" id="out-and-about">
+  <h2 class="title">Out &amp; About</h2>
+  <ul class="wall" id="wall"><li><button type="button" aria-label="Open photo 1 of 20"><img src="g-01.webp" alt="Steve out and about, photo 1 of 20" loading="lazy"></button></li><li><button type="button" aria-label="Open photo 2 of 20"><img src="g-02.webp" alt="Steve out and about, photo 2 of 20" loading="lazy"></button></li><li><button type="button" aria-label="Open photo 3 of 20"><img src="g-03.webp" alt="Steve out and about, photo 3 of 20" loading="lazy"></button></li><li><button type="button" aria-label="Open photo 4 of 20"><img src="g-04.webp" alt="Steve out and about, photo 4 of 20" loading="lazy"></button></li><li><button type="button" aria-label="Open photo 5 of 20"><img src="g-05.webp" alt="Steve out and about, photo 5 of 20" loading="lazy"></button></li><li><button type="button" aria-label="Open photo 6 of 20"><img src="g-06.webp" alt="Steve out and about, photo 6 of 20" loading="lazy"></button></li><li><button type="button" aria-label="Open photo 7 of 20"><img src="g-07.webp" alt="Steve out and about, photo 7 of 20" loading="lazy"></button></li><li><button type="button" aria-label="Open photo 8 of 20"><img src="g-08.webp" alt="Steve out and about, photo 8 of 20" loading="lazy"></button></li><li class="more-photo"><button type="button" aria-label="Open photo 9 of 20"><img src="g-09.webp" alt="Steve out and about, photo 9 of 20" loading="lazy"></button></li><li class="more-photo"><button type="button" aria-label="Open photo 10 of 20"><img src="g-10.webp" alt="Steve out and about, photo 10 of 20" loading="lazy"></button></li><li class="more-photo"><button type="button" aria-label="Open photo 11 of 20"><img src="g-11.webp" alt="Steve out and about, photo 11 of 20" loading="lazy"></button></li><li class="more-photo"><button type="button" aria-label="Open photo 12 of 20"><img src="g-12.webp" alt="Steve out and about, photo 12 of 20" loading="lazy"></button></li><li class="more-photo"><button type="button" aria-label="Open photo 13 of 20"><img src="g-13.webp" alt="Steve out and about, photo 13 of 20" loading="lazy"></button></li><li class="more-photo"><button type="button" aria-label="Open photo 14 of 20"><img src="g-14.webp" alt="Steve out and about, photo 14 of 20" loading="lazy"></button></li><li class="more-photo"><button type="button" aria-label="Open photo 15 of 20"><img src="g-15.webp" alt="Steve out and about, photo 15 of 20" loading="lazy"></button></li><li class="more-photo"><button type="button" aria-label="Open photo 16 of 20"><img src="g-16.webp" alt="Steve out and about, photo 16 of 20" loading="lazy"></button></li><li class="more-photo"><button type="button" aria-label="Open photo 17 of 20"><img src="g-17.webp" alt="Steve out and about, photo 17 of 20" loading="lazy"></button></li><li class="more-photo"><button type="button" aria-label="Open photo 18 of 20"><img src="g-18.webp" alt="Steve out and about, photo 18 of 20" loading="lazy"></button></li><li class="more-photo"><button type="button" aria-label="Open photo 19 of 20"><img src="g-19.webp" alt="Steve out and about, photo 19 of 20" loading="lazy"></button></li><li class="more-photo"><button type="button" aria-label="Open photo 20 of 20"><img src="g-20.webp" alt="Steve out and about, photo 20 of 20" loading="lazy"></button></li></ul>
+  <div class="more"><button class="btn" type="button" id="morephotos" aria-expanded="false">Show More</button></div>
+</section>
+<dialog id="lb" aria-label="Out &amp; About photo">
+  <button type="button" class="pv" aria-label="Previous photo">&lsaquo;</button>
+  <img alt="">
+  <button type="button" class="nx" aria-label="Next photo">&rsaquo;</button>
+  <button type="button" class="x" aria-label="Close">&#10005;</button>
+  <span class="count"></span>
+</dialog>
+
+<style>
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem)}
+.contact h3{font-size:clamp(1.5rem,2.4vw,2rem);margin-bottom:.5em}
+.contact .lead{font:500 clamp(1.5rem,2.8vw,2.3rem)/1.25 var(--display);font-style:italic;margin-bottom:1.6em}
+.contact .mail{color:var(--teal);font-weight:600;overflow-wrap:anywhere}
+.contact .btn{margin-top:1.4rem}
+form{background:var(--tint);border-radius:6px;padding:clamp(1.5rem,3.5vw,3rem)}
+form label{display:block;font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin:1.3rem 0 .4rem}
+form input,form textarea{width:100%;font:inherit;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:4px;padding:.85em 1em}
+form input:focus,form textarea:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(14,95,99,.12)}
+#sent{margin:1rem 0 0;min-height:1.5em;font-size:.9rem;color:var(--soft)}
+.social{display:flex;gap:.8rem;margin-top:2.2rem}.social a{display:grid;place-items:center;width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--ink);transition:background .2s,color .2s,border-color .2s}
+.social a:hover{background:var(--teal);border-color:var(--teal);color:#fff}.social svg{width:1.1rem;height:1.1rem;fill:currentColor}
+@media (max-width:820px){.contact{grid-template-columns:1fr}}
+</style>
+<section class="wrap contact" id="contact-me">
+  <div>
+    <h2 class="title">Contact Me</h2>
+    <p class="lead">Better yet, meet me in person!</p>
+    <h3>Liquorice Dragon</h3>
+    <p>Brighton, Brighton and Hove, UK</p>
+    <p><a class="mail" href="mailto:steve@liquoricedragon.com">steve@liquoricedragon.com</a></p>
+    <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Brighton%2C+Brighton+and+Hove%2C+UK" target="_blank" rel="noopener">Get directions</a>
+    <div class="social">
+      <a href="https://www.facebook.com/login" target="_blank" rel="noopener" aria-label="Facebook Social Link"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.7c0-.9.3-1.5 1.6-1.5h1.7V4.3c-.3 0-1.300-.1-2.500-.1-2.400 0-4.100 1.500-4.100 4.200v2.400H7.500V14h2.700v8z"/></svg></a>
+      <a href="https://www.instagram.com/accounts/login" target="_blank" rel="noopener" aria-label="Instagram Social Link"><svg viewBox="0 0 24 24"><path d="M12 7.300a4.700 4.700 0 1 0 0 9.400 4.700 4.700 0 0 0 0-9.400zm0 7.700a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.900a1.100 1.100 0 1 1-2.200 0 1.100 1.100 0 0 1 2.200 0zM21 8c-.1-1.500-.4-2.800-1.500-3.800C18.500 3.100 17.200 2.800 15.700 2.700c-1.500-.1-6-.1-7.500 0-1.500.1-2.800.4-3.800 1.500C3.300 5.200 3 6.500 2.900 8c-.1 1.500-.1 6 0 7.500.1 1.500.4 2.800 1.500 3.800 1 1.100 2.300 1.400 3.800 1.500 1.500.1 6 .1 7.500 0 1.500-.1 2.800-.4 3.800-1.500 1.100-1 1.400-2.300 1.500-3.800.1-1.500.1-6 0-7.500zm-2 9.100a3 3 0 0 1-1.700 1.700c-1.200.5-4 .4-5.300.4s-4.100.1-5.300-.4A3 3 0 0 1 5 17.100c-.5-1.200-.4-4-.4-5.300s-.1-4.100.4-5.300A3 3 0 0 1 6.700 4.800c1.200-.5 4-.4 5.300-.4s4.100-.1 5.300.4A3 3 0 0 1 19 6.500c.5 1.200.4 4 .4 5.300s.1 4.100-.4 5.300z"/></svg></a>
+    </div>
+  </div>
+  <form id="reach" novalidate>
+    <h3>Reach me here!</h3>
+    <label for="f-name">Name*</label><input id="f-name" name="name" type="text" autocomplete="name" required>
+    <label for="f-email">Email*</label><input id="f-email" name="email" type="email" autocomplete="email" required>
+    <label for="f-msg">Message*</label><textarea id="f-msg" name="message" rows="5" required></textarea>
+    <button class="btn" type="submit">Send</button>
+    <p id="sent" role="status"></p>
+  </form>
+</section>
+
+<style>
+footer{padding:2.5rem var(--pad);display:flex;flex-wrap:wrap;gap:1rem 2.5rem;align-items:center;justify-content:space-between;font-size:.8rem;color:var(--soft);border-top:1px solid var(--line)}
+footer ul{display:flex;gap:2rem;list-style:none;margin:0;padding:0;letter-spacing:.12em;text-transform:uppercase;font-weight:600}footer a{text-decoration:none}footer a:hover{color:var(--teal)}
+footer .origins{font:italic 500 1.2rem var(--display);color:var(--ink)}
+</style>
+<footer>
+  <ul><li><a href="#portfolio">Portfolio</a></li><li><a href="#contact-me">Contact Me</a></li></ul>
+  <span class="origins">Origins</span>
+  <span>Copyright © 2026 Liquorice Dragon - All Rights Reserved.</span>
+</footer>
+
+<canvas id="trail" aria-hidden="true"></canvas>
+<script>
+(function(){
+  var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+  // Join the dots: thread a line through a set of dots. Returns the line's length.
+  function thread(box,sel,mode){
+    var r=box.getBoundingClientRect(),pts=[].map.call(box.querySelectorAll(sel),function(d){var q=d.getBoundingClientRect();return [q.left-r.left+q.width/2,q.top-r.top+q.height/2]});
+    if(!pts.length)return 0;
+    if(mode==='x')pts.sort(function(a,c){return a[0]-c[0]});
+    if(mode==='loop')pts.push(pts[0]);
+    var len=0;for(var i=1;i<pts.length;i++)len+=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]);
+    var pl=box.querySelector('.join polyline');pl.setAttribute('points',pts.map(function(p){return p[0].toFixed(1)+','+p[1].toFixed(1)}).join(' '));
+    pl.style.setProperty('--len',Math.ceil(len));return len;
+  }
+  var bands=[].slice.call(document.querySelectorAll('[data-join]')),net=document.querySelector('[data-loop]'),grid=document.getElementById('thread'),gl=grid.querySelector('polyline'),knots=[].slice.call(grid.querySelectorAll('.knot')),glen=0;
+  function scrollThread(){
+    var r=grid.getBoundingClientRect(),mark=innerHeight*.62,first=knots[0].getBoundingClientRect().top,last=knots[knots.length-1].getBoundingClientRect().top;
+    var p=calm?1:Math.max(0,Math.min(1,(mark-first)/(last-first)));
+    gl.style.strokeDashoffset=glen*(1-p);
+    knots.forEach(function(k){k.classList.toggle('lit',calm||k.getBoundingClientRect().top<mark+2)});
+  }
+  function threadAll(){bands.forEach(function(b){thread(b,'.pip,.stray','x')});thread(net,'.node i','loop');glen=thread(grid,'.knot');scrollThread()}
+  threadAll();addEventListener('resize',threadAll);addEventListener('load',threadAll);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(threadAll);
+  [].forEach.call(grid.querySelectorAll('img'),function(im){im.addEventListener('load',threadAll)});
+  addEventListener('scroll',scrollThread,{passive:true});
+  requestAnimationFrame(function(){net.classList.add('joined')});
+  if('IntersectionObserver' in window&&!calm){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('joined');io.unobserve(e.target)}})},{threshold:.5});
+    bands.forEach(function(b){io.observe(b)});
+  }else bands.forEach(function(b){b.classList.add('joined')});
+
+  // A Diverse Portfolio: the picture and the dot rail follow whichever field is being read.
+  var cats=[].slice.call(document.querySelectorAll('.cat')),frames=document.querySelectorAll('.frames img'),rail=document.querySelector('.rail'),stops=rail.children;
+  function follow(){
+    var mark=innerHeight*.5,tops=cats.map(function(c){var r=c.getBoundingClientRect();return r.top+r.height/2}),i=0;
+    for(var j=0;j<tops.length;j++)if(tops[j]<=mark)i=j;
+    var f=i<tops.length-1?Math.max(0,Math.min(1,(mark-tops[i])/(tops[i+1]-tops[i]))):0;
+    if(f>.5&&i<tops.length-1)i++;
+    var p=Math.max(0,Math.min(1,((tops[0]>mark?0:(f>.5?i-1+f:i+f)))/(tops.length-1)));
+    rail.style.setProperty('--p',p.toFixed(3));
+    cats.forEach(function(c,n){c.classList.toggle('on',n===i);frames[n].classList.toggle('on',n===i);stops[n].classList.toggle('on',n===i);stops[n].classList.toggle('past',n<i)});
+  }
+  follow();addEventListener('scroll',follow,{passive:true});addEventListener('resize',follow);
+
+  // Out & About: photo wall with Show More, and a viewer for each photo.
+  var wall=document.getElementById('wall'),moreBtn=document.getElementById('morephotos'),lb=document.getElementById('lb'),lbImg=lb.querySelector('img'),shots=[].slice.call(wall.querySelectorAll('img')),at=0;
+  moreBtn.onclick=function(){var o=wall.classList.toggle('open');moreBtn.textContent=o?'Show Less':'Show More';moreBtn.setAttribute('aria-expanded',o);if(!o)document.getElementById('out-and-about').scrollIntoView()};
+  function show(i){at=(i+shots.length)%shots.length;lbImg.src=shots[at].src;lbImg.alt=shots[at].alt;lb.querySelector('.count').textContent=(at+1)+' / '+shots.length}
+  shots.forEach(function(im,i){im.parentNode.onclick=function(){show(i);try{lb.showModal()}catch(e){lb.setAttribute('open','')}}});
+  lb.querySelector('.pv').onclick=function(){show(at-1)};lb.querySelector('.nx').onclick=function(){show(at+1)};
+  lb.querySelector('.x').onclick=function(){lb.close()};
+  lb.addEventListener('click',function(e){if(e.target===lb)lb.close()});
+  lb.addEventListener('keydown',function(e){if(e.key==='ArrowRight')show(at+1);if(e.key==='ArrowLeft')show(at-1)});
+
+  // Contact form: opens the visitor's email app with the message ready to send.
+  var form=document.getElementById('reach'),sent=document.getElementById('sent');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=form.name.value.trim(),m=form.email.value.trim(),t=form.message.value.trim();
+    if(!n||!t||!/^\S+@\S+\.\S+$/.test(m)){sent.textContent='Add your name, a valid email and a message, then press Send.';return}
+    sent.textContent='Your email app should open with this message ready to send. If it doesn’t, email steve@liquoricedragon.com.';
+    try{location.href='mailto:steve@liquoricedragon.com?subject='+encodeURIComponent('Website message from '+n)+'&body='+encodeURIComponent(t+'\n\n'+n+'\n'+m)}catch(err){}
+  });
+
+  // Dragon trail: the cursor leaves dots behind and joins them up.
+  if(calm||!matchMedia('(hover:hover) and (pointer:fine)').matches)return;
+  var c=document.getElementById('trail'),x=c.getContext('2d'),pts=[],raf=0,k=0,cols=['#0E5F63'],LIFE=900;
+  function size(){var d=devicePixelRatio||1;c.width=innerWidth*d;c.height=innerHeight*d;x.setTransform(d,0,0,d,0,0)}
+  size();addEventListener('resize',size);
+  addEventListener('pointermove',function(e){
+    var l=pts[pts.length-1];
+    if(!l||Math.hypot(e.clientX-l.x,e.clientY-l.y)>46){pts.push({x:e.clientX,y:e.clientY,t:performance.now(),c:cols[0]});if(pts.length>7)pts.shift();if(!raf)raf=requestAnimationFrame(draw)}
+  });
+  function draw(now){
+    raf=0;x.clearRect(0,0,innerWidth,innerHeight);
+    pts=pts.filter(function(p){return now-p.t<LIFE});
+    for(var i=0;i<pts.length;i++){
+      var p=pts[i],a=1-(now-p.t)/LIFE;
+      if(i){x.globalAlpha=a*.55;x.strokeStyle='#0E5F63';x.lineWidth=1;x.beginPath();x.moveTo(pts[i-1].x,pts[i-1].y);x.lineTo(p.x,p.y);x.stroke();
+            }
+      x.globalAlpha=a;x.fillStyle=p.c;x.beginPath();x.arc(p.x,p.y,2.5,0,7);x.fill();
+    }
+    x.globalAlpha=1;if(pts.length)raf=requestAnimationFrame(draw);
+  }
+})();
+</script>
+</body>
+</html>
